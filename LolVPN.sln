@@ -1,0 +1,41 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11723.189
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LolVPN.Bot", "LolVPN.Bot\LolVPN.Bot.csproj", "{920352E1-9EC8-4569-A445-6F5CBD54C4EB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LolVPN.Server", "LolVPN.Server\LolVPN.Server.csproj", "{7D5809CF-20CB-4B88-9AEB-5FD10E50999E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LolVPN.Common", "LolVPN.Common\LolVPN.Common.csproj", "{527A379A-1E2C-4FD8-AE23-AA64F24FAD77}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{920352E1-9EC8-4569-A445-6F5CBD54C4EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{920352E1-9EC8-4569-A445-6F5CBD54C4EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{920352E1-9EC8-4569-A445-6F5CBD54C4EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{920352E1-9EC8-4569-A445-6F5CBD54C4EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D5809CF-20CB-4B88-9AEB-5FD10E50999E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D5809CF-20CB-4B88-9AEB-5FD10E50999E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D5809CF-20CB-4B88-9AEB-5FD10E50999E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D5809CF-20CB-4B88-9AEB-5FD10E50999E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{527A379A-1E2C-4FD8-AE23-AA64F24FAD77}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{527A379A-1E2C-4FD8-AE23-AA64F24FAD77}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{527A379A-1E2C-4FD8-AE23-AA64F24FAD77}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{527A379A-1E2C-4FD8-AE23-AA64F24FAD77}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {38B5EAFF-B5B0-437C-A917-A6506604638B}
+	EndGlobalSection
+EndGlobal

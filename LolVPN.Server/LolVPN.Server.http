@@ -1,0 +1,9 @@
+@LolVPN.Server_HostAddress = http://localhost:5281
+
+POST {{LolVPN.Server_HostAddress}}/api/key
+Content-Type: application/json
+
+{
+    "telegramId": 8150623092,
+    "keyValue": "vless://test-key-123"
+}

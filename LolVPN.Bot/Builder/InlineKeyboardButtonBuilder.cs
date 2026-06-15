@@ -1,0 +1,42 @@
+﻿using System.Reflection.Metadata.Ecma335;
+using Telegram.Bot.Types.ReplyMarkups;
+
+namespace LolVPN.Bot.Builder
+{
+    public class InlineKeyboardButtonBuilder
+    {
+        private string _text;
+        private string _callbackData;
+        private KeyboardButtonStyle? _style;
+
+        public InlineKeyboardButtonBuilder WithText(string text)
+        {
+            _text = text;
+            return this;
+        }
+        public InlineKeyboardButtonBuilder WithCallbackData(string callbackData)
+        {
+            if (callbackData is { Length: > 64 })
+                throw new InvalidOperationException("the length of the CallbackData cannot be more than 64");
+
+            _callbackData = callbackData;
+            return this;
+        }
+        public InlineKeyboardButtonBuilder WithStyle(KeyboardButtonStyle style)
+        {
+            _style = style;
+            return this;
+        }
+        public InlineKeyboardButton Build()
+        {
+            if (_text == null || _callbackData == null)
+                throw new InvalidOperationException("Text or callback data are empty");
+            return new InlineKeyboardButton()
+            {
+                Text = _text,
+                CallbackData = _callbackData,
+                Style = _style
+            };
+        }
+    }
+}
